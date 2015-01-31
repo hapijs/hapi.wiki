@@ -1,18 +1,18 @@
 The information below is references from the official Hapi.js [website](http://hapijs.com/). The purpose of this wiki page is to show how to install Hapi and make a sample server.
 
-1. Start by creating a package.json with...
+1) Start by creating a package.json with...
 
 ```Bash
 npm init
 ```
 
-2. Install hapi and save it to your `package.json` dependencies: 
+2) Install hapi and save it to your `package.json` dependencies: 
 
 ```Bash
 npm install hapi --save
 ```
 
-3. Create an `index.js` file with the following contents: 
+3) Create an `index.js` file with the following contents: 
 
 ```Javascript
 var Hapi = require('hapi');
@@ -37,4 +37,4 @@ server.route({
 server.start();
 ```
 
-4. Launch the application by running `node .` and point your browser to *localhost:8000/hello* 
+4) Launch the application by running `node .` and point your browser to *localhost:8000/hello* 
