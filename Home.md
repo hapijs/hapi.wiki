@@ -6,4 +6,4 @@ Welcome to the hapi wiki!
   * [Adding Routes](https://github.com/hapijs/hapi/wiki/Adding-routes)
   * [Using Plugins](https://github.com/hapijs/hapi/wiki/Using-plugins)
 2. [Routes](https://github.com/hapijs/hapi/wiki/Routes)
-3. Server Methods(https://github.com/hapijs/hapi/wiki/Server-methods)
+3. [Server Methods](https://github.com/hapijs/hapi/wiki/Server-methods)
