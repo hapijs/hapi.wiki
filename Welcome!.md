@@ -1,4 +1,0 @@
-Welcome!
-
-## Pages
-[Getting Started](#)
