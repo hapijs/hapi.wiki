@@ -1,4 +1,4 @@
-Welcome to the hapi wiki!
+Welcome to the hapi wiki! (Still under construction) 
 
 ### Tutorials
 1. [Getting Started](https://github.com/hapijs/hapi/wiki/Getting-Started)
