@@ -38,3 +38,5 @@ server.start();
 ```
 
 4) Launch the application by running `node .` and point your browser to *localhost:8000/hello* 
+
+Every major component of the `index.js` file shown above is summarized in the Getting Started section as a series of *sub-pages*. These pages consist of Creating a Server, adding routes and plugins. 
