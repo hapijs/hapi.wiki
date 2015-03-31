@@ -7,3 +7,12 @@ Welcome to the hapi wiki! (Still under construction)
   * [Using Plugins](https://github.com/hapijs/hapi/wiki/Using-plugins)
 2. [Routes](https://github.com/hapijs/hapi/wiki/Routes)
 3. [Server Methods](https://github.com/hapijs/hapi/wiki/Server-methods)
+
+### Migration Guides
+
+Here are the issues describing the changes introduces by the major release
+
+- [5.0.0 Release Notes](https://github.com/hapijs/hapi/issues/1645) 19 May 2014
+- [6.0.0 Release Notes](https://github.com/hapijs/hapi/issues/1707) 11 Jun 2014
+- [7.0.0 Release Notes](https://github.com/hapijs/hapi/issues/2023) 10 Oct 2014
+- [8.0.0 Release Notes](https://github.com/hapijs/hapi/issues/2186) 20 Nov 2014
