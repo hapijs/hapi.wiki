@@ -101,4 +101,4 @@ server.route({
 });
 ```
 
-In terms of functionality nothing has changed in the example below. However, some Hapi plugins - as in the case of `[lout](https://github.com/hapijs/lout)` - can use this information. lout uses the config information to generate documentation for your API. The metadata is associated with the route, and becomes available for inspection or display later. 
+In terms of functionality nothing has changed in the example below. However, some Hapi plugins - as in the case of [lout](https://github.com/hapijs/lout) - can use this information. lout uses the config information to generate documentation for your API. The metadata is associated with the route, and becomes available for inspection or display later. 
