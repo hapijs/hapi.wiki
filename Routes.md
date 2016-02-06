@@ -83,7 +83,7 @@ The request parameter is an object with details about the users request. This in
 The reply parameter is the method that is used to respond to the request. As you may have noticed in previous examples, if you wish to respond with a payload, you simply pass the payload as a parameter to `reply`. The payload can be a string, a buffer, a strem, or a JSON serialized object. `reply` can be chained with other methods to alter the response prior to being sent. For example, `reply('created').code(201)` will send the payload containing the string, `created`. The payload here, will also consist of the status code of 201 (default being 200). Additionally, headers, content types, content length, and other things can be altered. Please refer to the API reference for the details. 
 
 ## Config
-While the aforementioned three elements are essential to each routes, `config` paramter can also be added to each route. This parameter is used to specify things like validation, authentication, prerequisites, payload processing, and caching options. An example of using config is shown below but you should refer to the API reference for the details. 
+While the aforementioned three elements are essential to each routes, `config` parameter can also be added to each route. This parameter is used to specify things like validation, authentication, prerequisites, payload processing, and caching options. An example of using config is shown below but you should refer to the API reference for the details. 
 
 ``` Javascript
 server.route({
