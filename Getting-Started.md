@@ -15,11 +15,10 @@ npm install hapi --save
 3) Create an `index.js` file with the following contents: 
 
 ```Javascript
-var Hapi = require('hapi');
+var hapi = require('hapi');
 
 // Create a server with a host and port
-var server = new Hapi.Server();
-server.connection({
+var server = new hapi.server({
   host: 'localhost',
   port: 8000
 });
